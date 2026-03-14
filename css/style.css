@@ -1,0 +1,181 @@
+/* ============================================
+   Infografía: El Medio Ambiente de Chile
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Source Sans Pro', 'DejaVu Sans', Arial, Helvetica, sans-serif;
+    color: #222222;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+/* --- Hero / Header --- */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #062635 0%, #1696D2 50%, #55B748 100%);
+    color: #ffffff;
+    padding: 2rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.02em;
+}
+
+.hero .subtitle {
+    font-size: 1.3rem;
+    font-weight: 300;
+    opacity: 0.9;
+    max-width: 600px;
+    margin-bottom: 2rem;
+}
+
+.hero .scroll-hint {
+    font-size: 0.9rem;
+    opacity: 0.6;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 0.4; transform: translateY(0); }
+    50% { opacity: 0.8; transform: translateY(6px); }
+}
+
+/* --- Sections --- */
+.section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 2rem;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.section-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.section h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.section .insight {
+    font-size: 1.15rem;
+    color: #696969;
+    text-align: center;
+    max-width: 700px;
+    margin-bottom: 2rem;
+}
+
+.section .chart {
+    max-width: 800px;
+    width: 100%;
+}
+
+.section .chart img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.section .source {
+    font-size: 0.8rem;
+    color: #9D9D9D;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.section .source a {
+    color: #9D9D9D;
+    text-decoration: underline;
+}
+
+/* --- Color accents per section --- */
+.section--aire h2 { color: #1696D2; }
+.section--clima h2 { color: #DB2B27; }
+.section--bio h2 { color: #55B748; }
+.section--agua h2 { color: #1696D2; }
+
+/* --- Big number callout --- */
+.big-number {
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 0.3rem;
+}
+
+.big-number-label {
+    font-size: 1rem;
+    color: #696969;
+    margin-bottom: 2rem;
+}
+
+/* --- Footer --- */
+.footer {
+    background: #222222;
+    color: #D2D2D2;
+    padding: 3rem 2rem;
+    text-align: center;
+    font-size: 0.85rem;
+    line-height: 1.8;
+}
+
+.footer a {
+    color: #73BFE2;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer h3 {
+    color: #ffffff;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.footer .sources-list {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+    list-style: none;
+}
+
+.footer .sources-list li {
+    margin-bottom: 0.4rem;
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+    .hero h1 { font-size: 2rem; }
+    .hero .subtitle { font-size: 1rem; }
+    .section h2 { font-size: 1.5rem; }
+    .section { padding: 3rem 1rem; }
+    .big-number { font-size: 3rem; }
+}

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Medio Ambiente de Chile de un Vistazo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Hero -->
+    <header class="hero">
+        <h1>El Medio Ambiente de Chile</h1>
+        <p class="subtitle">
+            Una mirada a los datos de aire, clima, biodiversidad y agua
+            a lo largo del territorio nacional.
+        </p>
+        <p class="scroll-hint">↓ Desplázate para explorar</p>
+    </header>
+
+    <!-- 1. AIRE -->
+    <section class="section section--aire">
+        <div class="section-icon">🌤</div>
+        <h2>Calidad del Aire</h2>
+        <div class="big-number">87</div>
+        <div class="big-number-label">estaciones monitoreando PM2.5 en tiempo real</div>
+        <p class="insight">
+            La Región de Aysén presenta los niveles más altos de material particulado fino,
+            principalmente por el uso de leña para calefacción en invierno. El norte y sur
+            extremo respiran el aire más limpio del país.
+        </p>
+        <div class="chart">
+            <img src="img/01_aire.png" alt="Gráfico de barras horizontales mostrando PM2.5 promedio por región de Chile. Aysén lidera con los niveles más altos, superando la guía OMS de 15 µg/m³.">
+        </div>
+        <p class="source">
+            Fuente: <a href="https://sinca.mma.gob.cl" target="_blank">SINCA</a>,
+            Ministerio del Medio Ambiente · Datos en tiempo real · Marzo 2026
+        </p>
+    </section>
+
+    <!-- 2. CLIMA -->
+    <section class="section section--clima">
+        <div class="section-icon">🌡</div>
+        <h2>Clima en Santiago</h2>
+        <div class="big-number">30.6°C</div>
+        <div class="big-number-label">máxima promedio alcanzada en febrero 2026</div>
+        <p class="insight">
+            Santiago presenta una amplitud térmica marcada entre verano e invierno.
+            Las mínimas invernales bajan de los 6°C mientras que en verano las
+            máximas superan los 30°C consistentemente.
+        </p>
+        <div class="chart">
+            <img src="img/02_clima.png" alt="Gráfico de líneas mostrando temperatura máxima y mínima mensual en Santiago. La banda entre ambas líneas muestra la amplitud térmica, con máximas de 30°C en verano y mínimas de 5°C en invierno.">
+        </div>
+        <p class="source">
+            Fuente: <a href="https://open-meteo.com" target="_blank">Open-Meteo</a>
+            · Archive API · Abril 2025 – Marzo 2026
+        </p>
+    </section>
+
+    <!-- 3. BIODIVERSIDAD -->
+    <section class="section section--bio">
+        <div class="section-icon">🌿</div>
+        <h2>Biodiversidad Monitoreada</h2>
+        <div class="big-number">10.306</div>
+        <div class="big-number-label">registros de monitoreo en la Región Metropolitana (2025)</div>
+        <p class="insight">
+            Las plantas con flores (Magnoliopsida) y las aves dominan los registros
+            de monitoreo ambiental. Estos datos provienen de las Resoluciones de
+            Calificación Ambiental que obligan a las empresas a medir su impacto
+            en la fauna y flora local.
+        </p>
+        <div class="chart">
+            <img src="img/03_biodiversidad.png" alt="Gráfico de barras horizontales mostrando registros de biodiversidad en la RM por clase taxonómica. Magnoliopsida lidera con 4.521 registros, seguida de Aves con 3.108.">
+        </div>
+        <p class="source">
+            Fuente: <a href="https://snifa.sma.gob.cl/DatosAbiertos" target="_blank">SNIFA Datos Abiertos</a>,
+            Superintendencia del Medio Ambiente · 2025
+        </p>
+    </section>
+
+    <!-- 4. AGUA -->
+    <section class="section section--agua">
+        <div class="section-icon">💧</div>
+        <h2>Recursos Hídricos</h2>
+        <div class="big-number">400×</div>
+        <div class="big-number-label">diferencia en disponibilidad de agua entre el norte y sur de Chile</div>
+        <p class="insight">
+            El Norte Grande vive en estrés hídrico severo con menos de 500 m³ por persona
+            al año — muy por debajo del umbral de 1.700 m³ definido internacionalmente.
+            En contraste, la Zona Austral tiene agua en abundancia.
+        </p>
+        <div class="chart">
+            <img src="img/04_agua.png" alt="Gráfico de barras mostrando disponibilidad de agua por macrozona de Chile en escala logarítmica. Norte Grande en rojo con 500 m³/persona/año, muy bajo el umbral de estrés hídrico.">
+        </div>
+        <p class="source">
+            Fuente: Dirección General de Aguas (DGA) / Banco Mundial
+            · Estimaciones por macrozona
+        </p>
+    </section>
+
+    <!-- Footer con fuentes -->
+    <footer class="footer">
+        <h3>Fuentes y atribuciones</h3>
+        <ul class="sources-list">
+            <li>Calidad del aire: <a href="https://sinca.mma.gob.cl">SINCA</a> — Ministerio del Medio Ambiente de Chile</li>
+            <li>Clima: <a href="https://open-meteo.com">Open-Meteo</a> — Archive API (datos ERA5/ECMWF)</li>
+            <li>Biodiversidad: <a href="https://snifa.sma.gob.cl/DatosAbiertos">SNIFA Datos Abiertos</a> — Superintendencia del Medio Ambiente</li>
+            <li>Recursos hídricos: Dirección General de Aguas (DGA) / Banco Mundial</li>
+            <li>Estilo visual: <a href="https://github.com/hmlizama/dataviz-style">dataviz-style</a></li>
+            <li>Guía de selección de gráficos: <a href="https://www.data-to-viz.com">From Data to Viz</a></li>
+        </ul>
+        <p style="margin-top: 1.5rem; opacity: 0.6;">
+            Hecho con Python, matplotlib y datos abiertos · 2026
+        </p>
+    </footer>
+
+    <!-- Scroll animation -->
+    <script>
+        const sections = document.querySelectorAll('.section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.15
+        });
+        sections.forEach(s => observer.observe(s));
+    </script>
+
+</body>
+</html>
